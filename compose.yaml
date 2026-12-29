@@ -1,0 +1,9 @@
+#start up a local PostgreSQL database for development
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: jobq
+      POSTGRES_PASSWORD: jobq
+      POSTGRES_DB: jobq
+    ports: ["5432:5432"]
